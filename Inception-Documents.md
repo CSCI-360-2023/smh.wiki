@@ -1,4 +1,4 @@
-#**Use Cases**
+**Use Cases**
 1. Register user: cofc email 
 * Who’s involved: cofc student
 * What do they need: myportal username/password

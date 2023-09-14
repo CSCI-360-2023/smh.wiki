@@ -73,7 +73,7 @@ The listing below includes the necessary documents and procedures for our curren
 
 ## Domain Model
 
-[[https://github.com/CSCI-360-2023/smh/blob/main/Domain_Inception.png|alt=Domain Model Inception]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D1/Domain_Inception.png|alt=Domain Model Inception]]
 
 ## Supplementary Specification
 **Revision History:**
@@ -163,6 +163,6 @@ The quality or state of being available. In terms of the ticketing system, if th
 **ticket:**
 A certificate or token showing that a fare or admission fee has been paid.
 
-# Prototype
+## Prototype
 
-[[https://github.com/CSCI-360-2023/smh/blob/main/Prototype_Inception.jpg|alt=Prototype Inception]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D1/Prototype_Inception.jpg|alt=Prototype Inception]]

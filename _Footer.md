@@ -33,3 +33,36 @@
 6. Updating ticket availability
 7. Contact us: issues including payment not going through, event canceled/refund,  change of time and location
 8. Manage profile: picture, contact info
+
+# Fully Dressed Use Cases
+## Case 1
+| Use Case Name: | Checking Availability |
+| --- | --- |
+| Scope: | The system is under design |
+| Level: | “User - Goal” or subfunction |
+| Stakeholders and Interest: | People trying to find how many tickets are left |
+| Primary Actor:  | Any person trying to get tickets for a CofC event |
+| Preconditions: | There must be tickets available for people to buy for the event |
+| Success Guarantee: | If they have bought a ticket, then the counter of how many available tickets must go down |
+| Main Success Guarantee: | Searching for a CofC event, visually showing the amount of tickets left, if available allow them to buy the ticket |
+| Extensions:  | A failure would involve when people are buying the ticket, the availability counter is not updating |
+| Special Requirements: | Adding a timer for sales, showing how many tickets are left without clicking on the event, and pictures for the background of the event so that it has more appeal to the users. |
+| Technology and Data Variations List: | Use PayPal to buy the tickets, Using Apple Pay instead of manually typing the numbers on the user’s card |
+| Frequency of Occurrence: | Could be nearly continuous |
+| Miscellaneous: | Open Issues (None at the moment, will update per project) |
+
+## Case 2
+| Use Case Name: | Purchase ticket |
+| --- | --- |
+| Scope: | The system is under design |
+| Level: | “User - Goal” or subfunction |
+| Stakeholders and Interest: | People trying to purchase tickets for a CofC event |
+| Primary Actor:  | Any person trying to purchase tickets for a CofC event |
+| Preconditions: | The person must have a cougar card, debit card, credit card, PayPal account, or Apple Pay to purchase tickets. |
+| Success Guarantee: | If they have bought the ticket then the screen will display a receipt |
+| Main Success Guarantee: | The user will have the receipt of the purchased ticket saved on their in-app account
+| Extensions:  | A failure would involve the transaction not going through due to insufficient funds or a program error |
+| Special Requirements: | Adding a timer for sales, having the user select the number of tickets they are purchasing, and having the user enter their email and phone number while purchasing |
+| Technology and Data Variations List: | Use PayPal to buy the tickets, Using Apple Pay instead of manually typing the numbers on the user’s card, and using CofC ID to get access to free tickets |
+| Frequency of Occurrence: | Could be nearly continuous |
+| Miscellaneous: | Open Issues (None at the moment, will update per project) |

@@ -10,6 +10,9 @@ The listing below includes the necessary documents and procedures for our curren
 5. Glossary
 
 ## 2. Prototype
+
+![](https://ibb.co/gRRs6th)
+
 ## 3. Elaboration Documents I
 1. All Use Cases Fully Dressed
 2. System Sequence Diagrams

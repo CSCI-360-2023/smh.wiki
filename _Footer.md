@@ -70,6 +70,8 @@
 
 ## Domain Model
 
+[[https://github.com/CSCI-360-2023/smh/blob/main/Domain_Inception.png|alt=Domain Model Inception]]
+
 ## Supplementary Specification
 **Revision History:**
 | Version: | Date: | Description: | Author: |

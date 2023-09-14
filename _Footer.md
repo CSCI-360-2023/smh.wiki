@@ -131,7 +131,30 @@ Software Interface will be a web application that is run on a browser.
 | ID | Rule | Changeability | Source |
 | --- | --- | --- | --- |
 | RULE1 | Purchaser discount rule. Examples: CofC Employee 20% off, CofC Alumna 10% off, CofC Student free | High: Depending on the event and who it is made for the rules may vary. | CofC Event policy |
+
 | RULE2 | Sale (transaction-level) discount rules: Applies to pre-tax total. Examples: Buy a ticket, get 1 free for a friend; Free ticket after a certain amount of games attended | High: Each CofC event uses different rules depending on the kind of event, day, and hour. | CofC Event policy |
+
+**Legal Issues**
+The team will be using open source components to prevent licensing and legal restrictions to allow for the sale of College of Charleston events and tickets to events. All state tax rules will be applied, by law, but can change often. 
+
+**Information in Domains of Interest**
+_**Pricing:**_
+Pricing must be disclosed on the website prior to being purchased.
+
+_**Credit and Payment Handling:**_
+When the payment is process and approved, this payment is to then go to the seller and not the buyer.
+
+_**Sales Tax:**_
+Sales tax will be static and be added to every purchase.
 
 
 # Glossary
+**analysis:**
+An investigation of a domain that results in describing its static and dynamic characteristics. It emphasizes questions of “what,” rather than “how.”
+
+**availability:**
+The quality or state of being available. In terms of the ticketing system, if there are tickets available for the desired event. 
+
+**ticket:**
+A certificate or token showing that a fare or admission fee has been paid.
+

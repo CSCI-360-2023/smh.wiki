@@ -66,3 +66,9 @@
 | Technology and Data Variations List: | Use PayPal to buy the tickets, Using Apple Pay instead of manually typing the numbers on the user’s card, and using CofC ID to get access to free tickets |
 | Frequency of Occurrence: | Could be nearly continuous |
 | Miscellaneous: | Open Issues (None at the moment, will update per project) |
+
+# Domain Model
+
+# Supplementary Specification
+
+# Glossary

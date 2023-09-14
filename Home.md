@@ -11,7 +11,7 @@ The listing below includes the necessary documents and procedures for our curren
 
 ## 2. Prototype
 
-[[https://github.com/CSCI-360-2023/smh/blob/main/Prototype.jpg|alt=Prototype]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/Prototype_Inception.jpg|alt=Prototype Inception]]
 
 ## 3. Elaboration Documents I
 1. All Use Cases Fully Dressed

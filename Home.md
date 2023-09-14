@@ -168,7 +168,7 @@ A certificate or token showing that a fare or admission fee has been paid.
 
 [[https://github.com/CSCI-360-2023/smh/blob/main/Prototype_Inception.jpg|alt=Prototype Inception]]
 
--- ## 3. Elaboration Documents I
--- 1. All Use Cases Fully Dressed
--- 2. System Sequence Diagrams
--- 3. Operation Contracts
+<! -- ## 3. Elaboration Documents I -->
+<! -- 1. All Use Cases Fully Dressed -->
+<! -- 2. System Sequence Diagrams -->
+<! -- 3. Operation Contracts -->

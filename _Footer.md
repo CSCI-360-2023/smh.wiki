@@ -70,5 +70,68 @@
 # Domain Model
 
 # Supplementary Specification
+**Revision History:**
+| Version: | Date: | Description: | Author: |
+| --- | --- | --- | --- |
+| Inception Draft | September 14, 2023 | First Draft, To Be Refined | SMH + A |
+
+**Introduction:**
+Document for all requirements not captured in the use cases
+
+**Functionality:**
+(Functionality common across many use cases)
+
+_**Logging and Error Handling:**_
+Log all errors to persistent storage
+
+**Security:**
+All usage requires you to be logged in using a username and a special password
+
+**Usability** 
+_**Human Factors:**_
+Customers trying to buy tickets for events at the College of Charleston should feel an easy way to access the tickets and know the price of them. Therefore: 
+  * Text should be visible enough from 1 meter.
+  * Use colors that work with the different kinds of color blindness.
+  * App should follow standard design conventions; such as, well known button icons.
+Allowing the UI to be very easy to follow will make it flow relatively well and the user will be able to check the availability of the tickets as well as buying the tickets.
+
+**Reliability** 
+_**Recoverability:**_
+In the event that there are issues with outside sources; such as payment authorization, the team will use their own local solution to complete the sale of the ticket. (Figure out the specifics of this later)
+
+**Performance:**
+People purchasing tickets and checking the availability of tickets want to have the system work very quickly so that they can get the ticket and be done. We need the system to have the authorization be under a minute 
+
+**Supportability**
+_**Adaptability:**_
+Each user in the application has a different business rule depending on the need during the process of the sale and how the events are output into the system.
+
+_**Configurability: **_
+Unsure of configurations currently. Will be discussed soon. 
+
+**Implementation Constraints:**
+Undecided on what technology the team will be using.
+
+**Purchased Components:**
+None at the moment, will be changed in the future.
+
+**Free Open Source Components:**
+Once the team has decided on the technology, the open source components of that software will be used to optimize the development process. 
+
+**Interfaces**
+_**Noteworthy Hardware and Interface:**_
+Hardware:
+  * Touchscreeen device (cell phone tablet, laptop, etc.)
+  * Non-touchscreen device (desktop, laptop, etc.)
+
+_**Software Interfaces:**_
+Software Interface will be a web application that is run on a browser.
+
+**Application-Specific Domain (Business) Rules:**
+| ID | Rule | Changeability | Source |
+| --- | --- | --- | --- |
+| RULE1 | Purchaser discount rule. Examples: CofC Employee 20% off, CofC Alumna 10% off, CofC Student free | High: Depending on the event and who it is made for the rules may vary. | CofC Event policy |
+| RULE2 | Sale (transaction-level) discount rules: Applies to pre-tax total. Examples: Buy a ticket, get 1 free for a friend; Free ticket after a certain amount of games attended | High: Each CofC event uses different rules depending on the kind of event, day, and hour. | CofC Event policy |
+
 
 # Glossary

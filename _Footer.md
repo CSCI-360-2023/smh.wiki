@@ -1,3 +1,4 @@
+# Business Vision
 **Purpose:** Creating a mobile application that will be used as a ticketing system for all the College of Charleston events. This system will allow users to purchase and post College of Charleston events. 
 
 **Overview:** Implement software (to be determined) for College of Charleston events that interact with a database.

@@ -2,7 +2,6 @@
 
 The listing below includes the necessary documents and procedures for our current project.
 
-## 1. Inception documents
 ## Business Vision
 **Purpose:** Creating a mobile application that will be used as a ticketing system for all the College of Charleston events. This system will allow users to purchase and post College of Charleston events. 
 
@@ -164,6 +163,6 @@ The quality or state of being available. In terms of the ticketing system, if th
 **ticket:**
 A certificate or token showing that a fare or admission fee has been paid.
 
-## 2. Prototype
+# Prototype
 
 [[https://github.com/CSCI-360-2023/smh/blob/main/Prototype_Inception.jpg|alt=Prototype Inception]]

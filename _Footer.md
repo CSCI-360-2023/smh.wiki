@@ -1,4 +1,5 @@
-# Business Vision
+# Inception Documents
+## Business Vision
 **Purpose:** Creating a mobile application that will be used as a ticketing system for all the College of Charleston events. This system will allow users to purchase and post College of Charleston events. 
 
 **Overview:** Implement software (to be determined) for College of Charleston events that interact with a database.
@@ -34,8 +35,8 @@
 7. Contact us: issues including payment not going through, event canceled/refund,  change of time and location
 8. Manage profile: picture, contact info
 
-# Fully Dressed Use Cases
-## Case 1
+## Fully Dressed Use Cases
+### Case 1
 | Use Case Name: | Checking Availability |
 | --- | --- |
 | Scope: | The system is under design |
@@ -51,7 +52,7 @@
 | Frequency of Occurrence: | Could be nearly continuous |
 | Miscellaneous: | Open Issues (None at the moment, will update per project) |
 
-## Case 2
+### Case 2
 | Use Case Name: | Purchase ticket |
 | --- | --- |
 | Scope: | The system is under design |
@@ -67,9 +68,9 @@
 | Frequency of Occurrence: | Could be nearly continuous |
 | Miscellaneous: | Open Issues (None at the moment, will update per project) |
 
-# Domain Model
+## Domain Model
 
-# Supplementary Specification
+## Supplementary Specification
 **Revision History:**
 | Version: | Date: | Description: | Author: |
 | --- | --- | --- | --- |
@@ -147,7 +148,7 @@ _**Sales Tax:**_
 Sales tax will be static and be added to every purchase.
 
 
-# Glossary
+## Glossary
 **analysis:**
 An investigation of a domain that results in describing its static and dynamic characteristics. It emphasizes questions of “what,” rather than “how.”
 

@@ -106,7 +106,7 @@ People purchasing tickets and checking the availability of tickets want to have 
 _**Adaptability:**_
 Each user in the application has a different business rule depending on the need during the process of the sale and how the events are output into the system.
 
-_**Configurability: **_
+_**Configurability:**_
 Unsure of configurations currently. Will be discussed soon. 
 
 **Implementation Constraints:**
@@ -131,7 +131,6 @@ Software Interface will be a web application that is run on a browser.
 | ID | Rule | Changeability | Source |
 | --- | --- | --- | --- |
 | RULE1 | Purchaser discount rule. Examples: CofC Employee 20% off, CofC Alumna 10% off, CofC Student free | High: Depending on the event and who it is made for the rules may vary. | CofC Event policy |
-
 | RULE2 | Sale (transaction-level) discount rules: Applies to pre-tax total. Examples: Buy a ticket, get 1 free for a friend; Free ticket after a certain amount of games attended | High: Each CofC event uses different rules depending on the kind of event, day, and hour. | CofC Event policy |
 
 **Legal Issues**

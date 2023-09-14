@@ -1,0 +1,1 @@
+The inception documents include the business vision, 2 cases, domain model, supplementary specifications, and glossary. 

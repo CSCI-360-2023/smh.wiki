@@ -75,6 +75,9 @@ The listing below includes the necessary documents and procedures for our curren
 
 [[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D1/Domain_Inception.png|alt=Domain Model Inception]]
 
+## System Sequence Diagrams
+
+
 ## Supplementary Specification
 **Revision History:**
 | Version: | Date: | Description: | Author: |

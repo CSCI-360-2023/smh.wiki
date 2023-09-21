@@ -77,6 +77,9 @@ The listing below includes the necessary documents and procedures for our curren
 
 ## System Sequence Diagrams
 
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D2/Screenshot%202023-09-21%20at%204.49.27%E2%80%AFPM.png|alt=Purchase Ticket]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D2/Screenshot%202023-09-21%20at%204.49.38%E2%80%AFPM.png|alt=Check Availability]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D2/Screenshot%202023-09-21%20at%204.54.40%E2%80%AFPM.png|alt=Login Accessibility]]
 
 ## Supplementary Specification
 **Revision History:**
@@ -169,3 +172,65 @@ A certificate or token showing that a fare or admission fee has been paid.
 ## Prototype
 
 [[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D1/Prototype_Inception.jpg|alt=Prototype Inception]]
+
+## System Sequence Diagrams
+
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D2/Screenshot%202023-09-21%20at%204.49.27%E2%80%AFPM.png|alt=Purchase Ticket]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D2/Screenshot%202023-09-21%20at%204.49.38%E2%80%AFPM.png|alt=Check Availability]]
+[[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D2/Screenshot%202023-09-21%20at%204.54.40%E2%80%AFPM.png|alt=Login Accessibility]]
+
+## Operation Contracts
+
+<b>Check Ticket Availability</b>
+
+| Operation | SearchEvent(eventName: String) |
+| --- | --- |
+| Cross Reference | Check ticket availability |
+| Pre Condition | The user must be logged in and on the homepage of the application. The user must have either selected or typed in the specific event they are looking for. |
+| Post Condition | If they have fulfilled the necessary requirements for searching for the event, then the user will be able to select the event on the application. |
+
+| Operation | LookTicket(ticketID: String) |
+| --- | --- |
+| Cross Reference | Check ticket availability |
+| Pre Condition | There is a user, user is logged in, user searched for an event, and has selected the event of their choosing |
+| Post Condition | Ticket info is updated and returned if there are tickets available |
+
+| Operation | ReturnTicketInfo() |
+| --- | --- |
+| Cross Reference | Check ticket availability |
+| Pre Condition | The ticket info |
+| Post Condition | The ticket info and availability is sent and displayed to the user |
+
+<b>Login Accessibility<b/>
+
+| Operation | createUser() |
+| --- | --- |
+| Cross Reference | Creating a login for a user (login accessibility) |
+| Pre Condition | The person must have a unique username and a password  that must be 15 characters and include lower case letter, upper case letter, number, and special character |
+| Post Condition | If they have fulfilled the necessary requirements for a unique username and a password with all of the following conditions, then they will be accepted into the system |
+
+| Operation | userConfirm() |
+| --- | --- |
+| Cross Reference | The system has accepted the user into the system (login accessibility) |
+| Pre Condition | The person must have a unique username and a password  that must be 15 characters and include lower case letter, upper case letter, number, and special character |
+| Post Condition | If they have fulfilled the necessary requirements for a unique username and a password with all of the following conditions, then they will be accepted into the system |
+
+<b>Purchase Tickets<b/>
+
+| Operation | purchaseTickets(ticketID: int) |
+| --- | --- |
+| Cross Reference | Purchase Tickets |
+| Pre Condition | The user has logged in, added tickets to their cart, and then selected “Purchase Tickets” |
+| Post Condition | The ticket inventories are updated. |
+
+| Operation | updateInventory(ticketID: int) |
+| --- | --- |
+| Cross Reference | Purchase Tickets |
+| Pre Condition | The user has logged in, added tickets to their cart, and then selected “Purchase Tickets,” and the ticket inventories need to be updated |
+| Post Condition | The ticket inventories are updated and are confirmed |
+
+| Operation | confirmation(conNum: int, tickets: string) |
+| --- | --- |
+| Cross Reference | Purchase Tickets |
+| Pre Condition | The user has logged in, added tickets to their cart, then selected “Purchase Tickets,” and the ticket inventories are updated |
+| Post Condition | A confirmation number is created and printed on the confirmation screen with the purchased tickets |

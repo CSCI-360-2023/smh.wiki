@@ -1,7 +1,6 @@
 ## Abuse Case Operations Contracts
 
-### Abuse Case #1
-
+### Abuse Case
 | Name | accessData() |
 | --- | --- |
 | Use Case | Stolen Credentials |
@@ -23,6 +22,7 @@
 | Postcondition | System prompts for the PIN of the stored card. |
 
 | Name | enterPIN() |
+| --- | --- |
 | Use Case | Pin Required to Reuse Card Stored in Account |
 | Precondition | System has prompted for PIN. |
 | Postcondition | If PIN is correct, system confirms ticket purchase. |

@@ -14,7 +14,7 @@ If a malicious user gains access to another user's account and wishes to purchas
 
 [[https://github.com/CSCI-360-2023/smh/blob/main/TP%20D5/D5_2.png | alt="AC2_SSD.jpg"]]
 
-**Motivation:**
+# Motivation:
 We want everyone to have a peaceful and protective experience when looking at the CofC Ticketing System! We hope that you are very careful with how you display your information and possibly even delete your credit card number each time that you log on. This can stop you having a very harsh experience and keep coming back to CofC events!
 
 
